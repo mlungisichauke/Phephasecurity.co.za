@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" width="360" height="84">
+  <rect width="360" height="84" fill="#FFFFFF" rx="4"/>
+  <path d="M12 68 C8 60, 14 48, 28 43 C42 38, 46 24, 62 16 C75 10, 92 7, 102 4 C109 2, 118 6, 124 10 C126 12, 123 18, 116 19 C108 20, 102 22, 98 28 C94 35, 92 44, 82 48 C88 52, 98 54, 106 54 C110 54, 111 59, 105 60 C92 61, 78 58, 68 53 C61 57, 54 62, 46 62 C43 62, 43 56, 48 52 C40 50, 32 52, 25 58 C20 63, 22 72, 26 77 C27 79, 23 81, 19 78 C15 74, 14 71, 12 68 Z" fill="#001489"/>
+  <circle cx="58" cy="28" r="2.2" fill="#FFFFFF"/>
+  <circle cx="66" cy="24" r="2.5" fill="#FFFFFF"/>
+  <circle cx="74" cy="21" r="2" fill="#FFFFFF"/>
+  <circle cx="62" cy="34" r="2.3" fill="#FFFFFF"/>
+  <circle cx="71" cy="31" r="2.6" fill="#FFFFFF"/>
+  <circle cx="52" cy="36" r="2" fill="#FFFFFF"/>
+  <text x="132" y="42" font-family="'Arial Black', 'Segoe UI', Impact, sans-serif" font-weight="900" font-size="33" letter-spacing="0.5" fill="#001489">PHEPHA MV</text>
+  <text x="148" y="72" font-family="'Arial Black', 'Segoe UI', Impact, sans-serif" font-weight="900" font-size="29" letter-spacing="1.2" fill="#CC0000">SECURITY</text>
+</svg>
